@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Process</title>
+    <link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css">
+    <link rel="stylesheet" href="css/portfolio.css">
+    <link rel="stylesheet" href="css/font.css">
+    <!-- script -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.1/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.1/ScrollTrigger.min.js"></script>
+    <script src="js/plugin/scrolla.jquery.min.js"></script>
+    <script src="js/plugin/splitting.min.js"></script>
+    <script src="js/portfolio.js"></script>
+</head>
+<body>
+    <div class="wrap">
+        <header>
+            <div class="innerHeader">
+                <h1><a href="index.html"><img src="img/menuLogo.png" alt="로고"></a></h1>
+                <a href="#" class="openBtn">
+                    <span class="a"><img src="img/openBtn.svg" alt=""></span>
+                    <span class="b"><img src="img/openBtn.svg" alt=""></span>
+                </a>
+            </div><!--innerHeader-->
+        </header>
+        <div class="menuOpen">
+            <nav class="gnb en">
+                <div class="gnbTop">
+                    <a href="index.html" class="logo"><img src="img/menuLogo.png" alt="로고"></a>
+                    <a href="#" class="close">X</a>
+                </div>
+                <ul>
+                    <li><a href="index.html">H<span class="cosi">o</span>me</a></li>
+                    <li><a href="about.html">Ab<span class="cosi">o</span>ut Me</a></li>
+                    <li><a href="gallery.html"><span class="cosi">G</span>allery</a></li>
+                    <li><a href="portfolio.html">P<span class="cosi">o</span>rtf<span class="cosi">o</span>l<span class="italic">i</span>o</a></li>
+                </ul>
+            </nav>
+        </div><!--menuOpen-->
+        <!--visual-->
+        <section class="visual">
+            <div class="inner">
+                <p class="en">PROCESS OF</p>
+                <h2 class="cosi">PORTFOLIO</h2>
+                <ul class="en">
+                    <li><a href="#uiux">UI/UX PROCESS</a></li>
+                    <li><a href="#style">STYLE GUIDE</a></li>
+                    <li><a href="#test">CODING&TEST</a></li>
+                </ul>
+            </div>
+            <div class="prev en btn"><a href="sub_selecto.html">PREV</a></div>
+            <div class="next en btn"><a href="sub_seoriful.html">NEXT</a></div>
+        </section>
+        <section class="summary">
+            <div class="inner">
+                <div class="diagram">
+                    <p class=title>포트폴리오</p>
+                    <div class="circleBox en">
+                        <p class="c1">DYNAMIC</p>
+                        <p class="c2">TYPOGRAPHY</p>
+                        <p class="c3">BOLD</p>
+                    </div>
+                </div>
+                <div class="description">
+                    <ul class="en">
+                        <li><a href="#" onclick="window.open('index.html', '_blank','width=1420 height=1080')">PC</a></li>
+                        <li><a href="#" onclick="window.open('index.html', '_blank','width=768 height=1080')">TABLET</a></li>
+                        <li><a href="#" onclick="window.open('index.html', '_blank','width=480 height=1080')">MOBILE</a></li>
+                    </ul>
+                    <p class="text">
+                        퍼블리셔&프론트엔드 취업을 위한 웹 포트폴리오 사이트입니다. 지원자의 개성을 표현하기 위해 영상 포맷과 과감한 타이포그래피 오브젝트를 사용, 다양한 인터렉션을 구현하여 역동감을 주었습니다.
+                    </p>
+                    <div>
+                        <p class="program en">
+                            <span>PROGRAM</span>
+                            VISUAL STUDIO CODE <br>
+                            PHOTOSHOP<br>
+                            ILLUSTRATOR<br>
+                            ADOBE XD
+                        </p>
+                        <p class="date en">
+                            <span>DATE</span>
+                            2023.02 - 2023.03
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- uiuxProcess -->
+        <section class="uiux" id="uiux">
+            <div class="uiuxCover">
+                <h2 class="en title">UIUX PROCESS</h2>
+                <p class="en">HOW I WORKED</p>
+            </div>
+            <div class="container">
+                <div class="fix">
+                    <div class="text animate" data-animate="motion" data-splitting>
+                        <h2 class="en">UIUX<br> PR<span class="cosi">O</span>CESS</h2>
+                        <ul class="en">
+                            <li class="on"><a href="#li1" >Brainstorming</a></li>
+                            <li><a href="#li2">Mindmapping</a></li>
+                            <li><a href="#li3">Information Acrchitecture</a></li>
+                            <li><a href="#li4">Research</a></li>
+                            <li><a href="#li5">Concept & Idea Sketch</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <ul class="list">
+                    <li id="li1" class="li1">
+                        <h3 class="en">Brainstorming</h3>
+                        <p>UI/UX 컨셉 기획을 위해 주제 브레인스토밍하여 어피니티 다이어그램을 작성하였습니다.</p>
+                        <div class="imgBox">
+                            <p class="img1">
+                                <video autoplay muted loop>
+                                    <source src="img/port_brain_video1.mp4" >
+                                </video>
+                            </p>
+                            <p class="img2"><img src="img/port_brain_img1.jpg" alt=""></p>
+                            <p class="img2"><img src="img/port_brain_img2.jpg" alt=""></p>
+                        </div>
+                    </li>
+                    <li id="li2" class="li2">
+                        <h3 class="en">Mindmapping</h3>
+                        <p>키워드 구성을 위해 마인드맵을 작성, 팀별 회의를 통해 컨셉트를 기획했습니다.</p>
+                        <div class="imgBox">
+                            <p class="img1">
+                                <video autoplay muted loop>
+                                    <source src="img/port_mind_video1.mp4">
+                                </video>
+                            </p>
+                            <p class="img2">
+                                <video autoplay muted loop>
+                                    <source src="img/port_mind_video2.mp4">
+                                </video>
+                            </p>
+                            <p class="img2"><img src="img/port_mind_img2.jpg" alt=""></p>
+                        </div>
+                    </li>
+                    <li id="li3" class="li3">
+                        <h3 class="en">Information Acrchitecture</h3>
+                        <p>정보구조도를 설계하였습니다.</p>
+                        <div class="imgBox">
+                            <p><img src="img/port_info.png" alt=""></p>
+                        </div>
+                    </li>
+                    <li id="li4" class="li4">
+                        <h3 class="en">Research</h3>
+                        <p>아이디어 스케치를 바탕으로 페이지별로 디자인과 인터렉션을 참고할 레퍼런스를 탐색했습니다.</p>
+                        <div class="imgBox">
+                            <p ><img src="img/research.png" alt=""></p>
+                        </div>
+                    </li>
+                    <li id="li5" class="li5">
+                        <h3 class="en">Concept & Idea Sketch</h3>
+                        <p>컨셉에 맞게 페이지별 아이디어 스케치했습니다.</p>
+                        <div class="imgBox">
+                            <p>
+                                <img src="img/port_idea_index.png" alt="">
+                            </p>
+                            <p>
+                                <img src="img/port_idea_about.png" alt="">
+                            </p>
+                            <p>
+                                <img src="img/port_idea_gallery.png" alt="">
+                            </p>
+                            <p>
+                                <img src="img/port_idea_galSub.png" alt="">
+                            </p>
+                            <p>
+                                <img src="img/port_idea_port.png" alt="">
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="style" id="style">
+            <div class="inner">
+                <h2 class="en title">UI STYLE GUIDE</h2>
+                <p class="en">FOR WEB PORTFOLIO</p>
+                <div class="content1">
+                    <div class="logo">
+                        <span class="en">LOGO</span>
+                        <p><img src="img/port_style_logo1.png" alt=""></p>
+                        <p><img src="img/port_style_logo2.png" alt=""></p>
+                    </div>
+                    <div class="symbol">
+                        <span class="en">SYMBOL</span>
+                        <p class="img"><img src="img/port_style_symbol.png" alt=""></p>
+                        <p class=txt>로고의 첫글자를 딴 심볼 아이콘입니다.<br>
+                        포트폴리오 컨셉의 아이덴티티를 살려<br>
+                        음표 모양으로 각색하였습니다.</p>
+                    </div>
+                </div><!--content1-->
+                <div class="content2">
+                    <div class="paragraph">
+                        <p class="en sub">PARAGRAPH</p>
+                        <p class="img"><img src="img/port_para.png" alt=""></p>
+                    </div>
+                    <div class="color">
+                        <p class="en sub">COLOR PALLETE</p>
+                        <p class="img"><img src="img/port_color.png" alt=""></p>
+                    </div>
+                </div>
+                <div class="content3">
+                    <p class="en sub">FONTS</p>
+                    <ul class="fontBox">
+                        <li>
+                            <p><img src="img/port_font1.png" alt=""></p>
+                        </li>
+                        <li>
+                            <p><img src="img/port_font2.png" alt=""></p>
+                        </li>
+                        <li>
+                            <p><img src="img/port_font3.png" alt=""></p>
+                        </li>
+                    </ul>
+                </div>
+            </div><!--inner-->
+        </section>
+        <section class="wire">
+            <div class="inner">
+                <h2 class="title">WIRE FRAME</h2>
+                <div class="content">
+                    <p>ADOBE XD 프로그램으로 작성하였습니다.</p>
+                    <ul>
+                        <li><img src="img/port_wire_index.png" alt=""></li>
+                        <li><img src="img/port_wire_about.png" alt=""></li>
+                        <li><img src="img/port_wire_gallery.png" alt=""></li>
+                        <li><img src="img/port_wire_gallerySub.png" alt=""></li>
+                        <li><img src="img/port_wire_portfolio.png" alt=""></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="test" id="test">
+            <div class="inner">
+                <h2 class="title">CODING & TEST</h2>
+                <div class="coding">
+                    <video autoplay muted loop>
+                        <source src="img/port_coding1.mp4" alt="">
+                    </video>
+                </div>
+                <div class="descBox">
+                    <div class="text">
+                        <p class="sub">사용성 테스트를 거쳐 아래 사항을 보완하였습니다. </p>
+                        <p>- 정보 중요도에 따른 폰트 크기 조정<br>
+                        - 동영상 포맷 변경으로 로딩 속도 개선</p>
+                    </div>
+                    <div class="img"><img src="" alt=""></div>
+                </div>
+                <div class="pc">
+                    <p></p>
+                    <p class="img"></p>
+                </div>
+                <div class="tablet">
+                    <p></p>
+                    <p class="img"></p>
+                </div>
+                <div class="mobile">
+                    <p></p>
+                    <p class="img"></p>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <div class="inner">
+                <h2><a href="#"><img src="img/menuLogo.png" alt=""></a></h2>
+                <p class="contact">C<span class="cosi">O</span>NTACT <span class="cosi">ME</span></p>
+                <ul class="en">
+                    <li>
+                        <p class="name">JEON<br>MIKYEONG</p>
+                        <p>EMAIL <br>ADDRESS</p>
+                        <p>mkyng.jeon@gmail.com <br> Dongjak, Seoul</p>
+                    </li>
+                    <li class="copyright">©2023</li>
+                    <li>PHONE<br><span>010-4936-6224</span></li>
+                </ul>
+            </div>
+        </footer>
+        <a href="#" class="topBtn"><span class="lnr lnr-chevron-up"></span></a>
+    </div>
+</body>
+</html>

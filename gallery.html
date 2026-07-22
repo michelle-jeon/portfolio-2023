@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <!-- style -->
+    <link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css">
+    <link rel="stylesheet" href="css/font.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <!-- script -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.1/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.1/ScrollTrigger.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script>
+    <script src="js/gallery.js"></script>
+    <!-- 스크롤 트리거 스크립트 body 아래에잇음 -->
+</head>
+<body>
+     <div class="wrap">
+        <header>
+            <div class="innerHeader">
+                <h1><a href="index.html"><img src="img/menuLogo.png" alt="로고"></a></h1>
+                <a href="#" class="openBtn">
+                    <span class="a"><img src="img/openBtn.svg" alt=""></span>
+                    <span class="b"><img src="img/openBtn.svg" alt=""></span>
+                </a>
+            </div><!--innerHeader-->
+        </header>
+        <div class="menuOpen">
+            <nav class="gnb en">
+                <div class="gnbTop">
+                    <a href="index.html" class="logo"><img src="img/menuLogo.png" alt="로고"></a>
+                    <a href="#" class="close">X</a>
+                </div>
+                <ul>
+                    <li><a href="index.html">H<span class="cosi">o</span>me</a></li>
+                    <li><a href="about.html">Ab<span class="cosi">o</span>ut Me</a></li>
+                    <li><a href="gallery.html"><span class="cosi">G</span>allery</a></li>
+                    <li><a href="portfolio.html">P<span class="cosi">o</span>rtf<span class="cosi">o</span>l<span class="italic">i</span>o</a></li>
+                </ul>
+            </nav>
+        </div><!--menuOpen-->
+        <section class="visual">
+            <div class="inner">
+                <div class="score">
+                    <p><img src="img/SCROLL.png" alt=""></p>
+                    <div class="noteLine">
+                        <span class="line"></span>
+                        <span class="line"></span>
+                        <span class="line"></span>
+                        <span class="line"></span>
+                        <span class="line"></span>
+                    </div>
+                    <ul>
+                        <li><img src="img/O.png" alt=""></li>
+                        <li><img src="img/O.png" alt=""></li>
+                        <li><img src="img/O.png" alt=""></li>
+                        <li><img src="img/O_green.png" alt=""></li>
+                    </ul>
+                </div>
+                <div class="visualText">
+                    <div class="restBox">
+                        <p><img src="img/galleryRest.png" alt=""></p>
+                        <p><img src="img/galleryRest.png" alt=""></p>
+                        <p><img src="img/galleryRest.png" alt=""></p>
+                    </div>
+                    <div class="textBox">
+                        <p class="en">WHAT I'VE DONE AND LEARNED</p>
+                        <h2 class="cosi">GALLERY</h2>
+                        <ul class="en">
+                            <li><a href="#clone">CLONE CODING</a></li>
+                            <li><a href="#graphic">GRAPHIC DESIGN</a> </li>
+                            <li><a href="#ncs">NCS</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div><!--inner-->
+        </section>
+        <section class="cloneCoding" id="clone">
+            <div class="inner">
+                <h2 class="title">clone coding</h2>
+                <p class="subtitle">학습 목적으로 직접 제작한 클론코딩 페이지입니다.</p>
+                <ul class="galleryList cosi">
+                    <li>
+                        <a href="sub_seoriful.html">
+                            <span class="num">(01)</span><span class="title">SEORIFUL</span>
+                        </a>
+                        <p class="img"><img src="img/cloneCoding.jpg" alt=""></p>
+                    </li>
+                    <li>
+                        <a href="sub_musign.html">
+                            <span class="num">(02)</span><span class="title">MUSIGN</span>
+                        </a>
+                        <p class="img"><img src="img/cloneCoding2.jpg" alt=""></p>
+                    </li>
+                    <li>
+                        <a href="sub_daebang.html" >
+                            <span class="num">(03)</span><span class="title">DAEBANG</span>
+                        </a>
+                        <p class="img"><img src="img/cloneCoding3.jpg" alt=""></p>
+                    </li>
+                    <li>
+                        <a href="sub_crew.html">
+                            <span class="num">(04)</span><span class="title">CREW A LA MODE</span>
+                        </a>
+                        <p class="img"><img src="img/cloneCoding4.jpg" alt=""></p>
+                    </li>
+                    <li>
+                        <a href="sub_phomein.html">
+                            <span class="num">(05)</span><span class="title">PHO MEIN</span>
+                        </a>
+                        <p class="img"><img src="img/cloneCoding5.jpg" alt=""></p>
+                    </li>
+                    <li>
+                        <a href="sub_dopda.html">
+                            <span class="num">(06)</span><span class="title">DOPDA</span>
+                        </a>
+                        <p class="img"><img src="img/cloneCoding6.jpg" alt=""></p>
+                    </li>
+                    <li>
+                        <a href="sub_ystudio.html">
+                            <span class="num">(07)</span><span class="title">YSTUDIO</span>
+                        </a>
+                        <p class="img"><img src="img/cloneCoding7.jpg" alt=""></p>
+                    </li>
+                    <li class="twoline">
+                        <a href="sub_hanhwa.html">
+                            <span class="num">(08)</span><span class="title">HANHWA<br>CHEMICAL</span>
+                        </a>
+                        <p class="img"><img src="img/cloneCoding8.jpg" alt=""></p>
+                    </li>
+                    <li>
+                        <a href="sub_kca.html">
+                            <span class="num">(09)</span><span class="title">K.C.A.</span>
+                        </a>
+                        <p class="img"><img src="img/cloneCoding9.jpg" alt=""></p>
+                    </li>
+                    <li>
+                        <a href="sub_selecto.html">
+                            <span class="num">(10)</span><span class="title">SELECTO</span>
+                        </a>
+                        <p class="img"><img src="img/cloneCoding10.jpg" alt=""></p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="graphic" id="graphic">
+                <h2 class="title">graphic design</h2>
+                <p class="subtitle">마케터와 웹디자이너로 근무하며 제작했던 홍보물 및 배너메뉴 작업물입니다.</p>
+                <div class="img"></div>
+                <!-- <p class="img"><img src="img/galleryMockup.png" alt=""></p> -->
+
+        </section>
+
+        <section class="ncs" id="ncs">
+            <div class="inner">
+                <h2 class="title">ncs process</h2>
+                <p class="subtitle"></p>
+                <ul class="list">
+                    <li class="a">
+                        <div class="box">
+                            <a href="#" class="boxInner" onclick="window.open('ncs/UIUX_Concept.pdf', '_blank','width=1420 height=1080')">
+                                <span class="subject">UI 콘셉트 기획</span>
+                                <span class="date">DATE 20221122</span>
+                                <span class="desc">UI 설계 산출물과 GUI 디자인 가이드를
+                                바탕으로 UI 설계와 UI 구현 표준 검토 능력</span>
+                                <span class="arrow"><img src="img/rightArrow.png" alt=""></span>
+                                <span class="category">웹 UI 구현 및 테스트</span>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="c">
+                        <div class="box">
+                            <a href="#" class="boxInner"onclick="window.open('ncs/UI_Implement.pdf', '_blank','width=1420 height=1080')">
+                                <span class="subject">UI 구현</span>
+                                <span class="date">DATE 20230229</span>
+                                <span class="desc">UI 설계 산출물과 GUI 디자인 가이드를
+                                바탕으로 UI 설계와 UI 구현 표준 검토 능력</span>
+                                <span class="arrow"><img src="img/rightArrow.png" alt=""></span>
+                                <span class="category">웹 UI 구현 및 테스트</span>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="a">
+                        <div class="box">
+                            <a href="#" class="boxInner" onclick="window.open('ncs/UI_Test.pdf', '_blank','width=1420 height=1080')">
+                                <span class="subject">UI 테스트</span>
+                                <span class="date">DATE 20230306</span>
+                                <span class="desc">UI 설계 산출물과 GUI 디자인 가이드를
+                                바탕으로 UI 설계와 UI 구현 표준 검토 능력</span>
+                                <span class="arrow"><img src="img/rightArrow.png" alt=""></span>
+                                <span class="category">웹 UI 구현 및 테스트</span>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="b">
+                        <div class="box">
+                            <a href="#" class="boxInner" onclick="window.open('ncs/developer_Environment.pdf', '_blank','width=1420 height=1080')">
+                                <span class="subject">개발자 환경 구축</span>
+                                <span class="date">DATE 20230229</span>
+                                <span class="desc">UI 설계 산출물과 GUI 디자인 가이드를
+                                바탕으로 UI 설계와 UI 구현 표준 검토 능력</span>
+                                <span class="arrow"><img src="img/rightArrow.png" alt=""></span>
+                                <span class="category">웹 UI 구현 및 테스트</span>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="b">
+                        <div class="box">
+                            <a href="#" class="boxInner"  onclick="window.open('ncs/programming_Lang.pdf', '_blank','width=1420 height=1080')">
+                                <span class="subject">프로그래밍 언어활용</span>
+                                <span class="date">DATE 20230331</span>
+                                <span class="desc">UI 설계 산출물과 GUI 디자인 가이드를
+                                바탕으로 UI 설계와 UI 구현 표준 검토 능력</span>
+                                <span class="arrow"><img src="img/rightArrow.png" alt=""></span>
+                                <span class="category">웹 UI 구현 및 테스트</span>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="a">
+                        <div class="box">
+                            <a href="#" class="boxInner">
+                                <span class="subject">2D그래픽디자인</span>
+                                <span class="date">DATE 20221108</span>
+                                <span class="desc">UI 설계 산출물과 GUI 디자인 가이드를
+                                바탕으로 UI 설계와 UI 구현 표준 검토 능력</span>
+                                <span class="arrow"><img src="img/rightArrow.png" alt=""></span>
+                                <span class="category">웹 UI 구현 및 테스트</span>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="c">
+                        <div class="box">
+                            <a href="#" class="boxInner">
+                                <span class="subject">UIUX 요구분석</span>
+                                <span class="date">DATE 20221115</span>
+                                <span class="desc">UI 설계 산출물과 GUI 디자인 가이드를
+                                바탕으로 UI 설계와 UI 구현 표준 검토 능력</span>
+                                <span class="arrow"><img src="img/rightArrow.png" alt=""></span>
+                                <span class="category">웹 UI 구현 및 테스트</span>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="c">
+                        <div class="box">
+                            <a href="#" class="boxInner">
+                                <span class="subject">UI 아키텍처 설계</span>
+                                <span class="date">DATE 20221130</span>
+                                <span class="desc">UI 설계 산출물과 GUI 디자인 가이드를
+                                바탕으로 UI 설계와 UI 구현 표준 검토 능력</span>
+                                <span class="arrow"><img src="img/rightArrow.png" alt=""></span>
+                                <span class="category">웹 UI 구현 및 테스트</span>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="b">
+                        <div class="box">
+                            <a href="#" class="boxInner">
+                                <span class="subject">React.js</span>
+                                <span class="date">DATE 시험예정</span>
+                                <span class="desc">UI 설계 산출물과 GUI 디자인 가이드를
+                                바탕으로 UI 설계와 UI 구현 표준 검토 능력</span>
+                                <span class="arrow"><img src="img/rightArrow.png" alt=""></span>
+                                <span class="category">웹 UI 구현 및 테스트</span>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="a">
+                        <div class="box">
+                            <a href="#" class="boxInner">
+                                <span class="subject">앱 테스트</span>
+                                <span class="date">DATE 시험예정</span>
+                                <span class="desc">UI 설계 산출물과 GUI 디자인 가이드를
+                                바탕으로 UI 설계와 UI 구현 표준 검토 능력</span>
+                                <span class="arrow"><img src="img/rightArrow.png" alt=""></span>
+                                <span class="category">웹 UI 구현 및 테스트</span>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="a">
+                        <div class="box">
+                            <a href="#" class="boxInner">
+                                <span class="subject">앱 배포</span>
+                                <span class="date">DATE 시험예정</span>
+                                <span class="desc">UI 설계 산출물과 GUI 디자인 가이드를
+                                바탕으로 UI 설계와 UI 구현 표준 검토 능력</span>
+                                <span class="arrow"><img src="img/rightArrow.png" alt=""></span>
+                                <span class="category">웹 UI 구현 및 테스트</span>
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="whatAbout">
+            <div class="inner">
+                <h2 class="title">what about</h2>
+                <ul>
+                    <li><a href="about.html">
+                        <p class="cosi">ABOUT</p>
+                    </a></li>
+                    <li><a href="portfolio.html">
+                        <p class="cosi">PORTFOLIO<br><span class="en">PROCESS</span></p>
+                    </a></li>
+                    <li><a href="#">
+                        <p class="cosi">BLOG</p>
+                    </a></li>
+                </ul>
+            </div>
+        </section>
+            
+        <footer>
+            <div class="inner">
+                <h2><a href="#"><img src="img/LOGO.svg" alt=""></a></h2>
+                <p class="contact">C<span class="cosi">O</span>NTACT <span class="cosi">ME</span></p>
+                <ul class="en">
+                    <li>
+                        <p class="name">JEON<br>MIKYEONG</p>
+                        <p>EMAIL <br>ADDRESS</p>
+                        <p>mkyng.jeon@gmail.com <br> Dongjak, Seoul</p>
+                    </li>
+                    <li class="copyright">©2023</li>
+                    <li>PHONE<br><span>010-4936-6224</span></li>
+                </ul>
+            </div>
+        </footer>
+        <a href="#" class="topBtn"><span class="lnr lnr-chevron-up"></span></a>
+     </div>
+     <script>
+        gsap.timeline({
+        scrollTrigger:{
+            trigger: '.visual',
+            start: '00% 00%',
+            end: '100% 5%',
+            scrub:1,
+            pin:'.visual',
+            // markers:true,
+        }
+    })
+    // .to('.visual .score',{x:"-15vw",duration:1,ease:'none'},0)
+    .to('.noteLine span:nth-child(1)',{x:-100,duration:1,ease:'none'},0)
+    .to('.noteLine span:nth-child(2)',{x:-100,duration:1.1,ease:'none'},0)
+    .to('.noteLine span:nth-child(3)',{x:-100,duration:1.2,ease:'none'},0)
+    .to('.noteLine span:nth-child(4)',{x:-100,duration:1.4,ease:'none'},0)
+    .to('.noteLine span:nth-child(5)',{x:-100,duration:1.6,ease:'none'},0)
+
+    .to('.score ul li:nth-child(1)',{x:-100,duration:1,ease:'none'},0)
+    .to('.score ul li:nth-child(2)',{x:-100,duration:1.1,ease:'none'},0)
+    .to('.score ul li:nth-child(3)',{x:-100,duration:1.2,ease:'none'},0)
+    .to('.score ul li:nth-child(4)',{x:-100,duration:1.4,ease:'none'},0)
+
+    .to('.visual .visualText',{x:"-5vw",duration:1,ease:'none'},0)
+
+    gsap.registerPlugin(ScrollTrigger) //scrolltrigger를 원활하게하겟다는거
+
+        //1.X축 가로 스크롤 horizantal scroll
+        //요즘 변수는 var무조건 쓰지않고 스크롤값같은 바뀌는건 let 이름같은안바뀌는건 const를 쓴대.
+        let list = gsap.utils.toArray(".ncs .list li"); //utils.toArray는 배열아닌걸 배열화시켜서 변수 list한테 갖다누는거
+        let listA = gsap.utils.toArray(".ncs .list li.a");
+        let listB = gsap.utils.toArray(".ncs .list li.b");
+        let listC = gsap.utils.toArray(".ncs .list li.c");
+
+        let scrollTween = gsap.to(list, {
+            xPercent: -100 * (list.length - 1),
+            ease : "none",
+            scrollTrigger : {
+                trigger : ".ncs .inner",
+                pin:true,
+                scrub: 1, //부드럽게진행되라고 1
+                end : "200%", //시작 안써도 애니메이션처럼 시작과끝이 걍 기본ㅂ값이라서 지한테 감
+                // markers:trues
+            }
+        });
+
+gsap.to(listA, {
+    y:50,
+    rotation: 10,
+    scrollTrigger:{
+        trigger: ".ncs .inner",
+        pin: true,
+        scrub: 1,
+        end: "200%",
+        // markers: true
+    }
+})
+
+gsap.to(listB, {
+    y:-80,
+    rotation: 20,
+    scrollTrigger:{
+        trigger: ".ncs .inner",
+        pin: true,
+        scrub: 1,
+        end: "200%"
+    }
+})
+
+gsap.to(listC, {
+    rotation: -20,
+    scrollTrigger:{
+        trigger: ".ncs .inner",
+        pin: true,
+        scrub: 1,
+        end: "200%"
+    }
+})
+    </script>
+</body>
+</html>

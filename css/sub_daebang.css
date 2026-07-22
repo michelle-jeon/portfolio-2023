@@ -1,0 +1,26 @@
+@charset "utf-8";
+
+/* section.visual */
+.visual {width: 100%;height: 100vh;background: #000 url(../img/daebangVisBack.png) no-repeat;background-size:cover;overflow: hidden;background-position: 50%,50%;position: relative;}
+.visual .inner {width: 70%;margin:0 auto;overflow: hidden;}
+.visual .inner .thumbBox {height: 70vh;margin:15vh auto 20px;background: url(../img/daebangVis.jpg) no-repeat;background-size:cover;background-position:50%,50%;overflow: hidden;position: relative;}
+.visual .inner .thumbBox .titleBox {position: absolute;right:0;bottom:0;color:#fff;padding:40px;box-sizing: border-box;text-align: right;}
+.visual .inner .thumbBox .titleBox p {font-size: 30px;font-weight: 200;}
+.visual .inner .thumbBox .titleBox h2 {font-size: 72px;margin:10px 0 20px;font-weight: normal;}
+
+.visual .inner ul {width: 350px;display: flex;justify-content: space-between;float:right;}
+.visual .inner ul li {width:100px;height: 100%;padding:8px 15px;border-radius: 30px;box-sizing: border-box;text-align: center;background: rgba(0,0,0,0.1);font-weight: 200;}
+
+/* 이전다음버튼 */
+.visual .btn {width:100px;position: absolute;top:50%;}
+.visual .btn a {display: block;width: 100%;height: 100%;color:#fff;}
+.visual .prev {left:0;text-align: right;}
+.visual .prev::before {content:'';width:40px;height:1px;position: absolute;left:0px;top:50%;background: #fff;}
+.visual .next {right:0;}
+.visual .next::before {content:'';width:40px;height:1px;position: absolute;right:0px;top:50%;background: #fff;}
+
+/* style guide */
+.style .inner .styleBox .color .colorBox li {margin-bottom:20px;}
+.style .inner .styleBox .color .colorBox li:nth-child(1)::before {background: #F8B922;}
+.style .inner .styleBox .color .colorBox li:nth-child(2)::before {background: #191A1A;border:1px solid #E7E7E7;box-sizing: border-box;}
+.style .inner .styleBox .color .colorBox li:nth-child(3)::before {background: #E7E7E7;}
